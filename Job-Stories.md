@@ -1,4 +1,4 @@
-# Job Stories
+
 
 We created job stories to describe what different users need from the system and why. These helped guide the features we included in our design.
 
