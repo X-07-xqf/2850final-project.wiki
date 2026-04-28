@@ -1,67 +1,75 @@
 # Job Stories
 
+We created job stories to describe what different users need from the system and why. These helped guide the features we included in our design.
+
+---
+
 ## Subscriber Features
 
-### Logging Meals
+### Recipe Search
 
-As a user, when I eat a meal, I want to quickly log it so that I can keep track of my diet over time.
-
----
-
-### Viewing Progress
-
-As a user, when I open the app, I want to see simple summaries of my eating habits so that I can understand if I am improving.
+As a subscriber, when I want to cook, I want to search for recipes using ingredients I already have and apply filters (e.g. low salt or under 30 minutes) so that I can find quick and suitable meals.
 
 ---
 
-### Getting Feedback
+### Quick Meal Logging
 
-As a user, when I log my meals regularly, I want to receive feedback so that I can improve my eating habits.
-
----
-
-### Searching Recipes
-
-As a user, when I want to cook, I want to search for recipes based on ingredients so that I can make meals with what I already have.
+As a subscriber, when I log a meal, I want to do it quickly using recent or saved meals so that I don’t spend too much time on the app.
 
 ---
 
-### Saving Recipes
+### Daily Reminders
 
-As a user, when I find a recipe I like, I want to save it so that I can use it again later.
+As a subscriber, when I forget to log meals, I want to receive reminders so that I can stay consistent and track my diet properly.
 
 ---
 
 ## Beginner Cook Features
 
-### Easy Instructions
+### Saving Recipes
 
-As a beginner, when I open a recipe, I want clear step-by-step instructions so that I can follow it without confusion.
+As a beginner cook, when I find a recipe I like, I want to save it so that I can easily find it later.
 
 ---
 
-## Busy User Features
+### Viewing Simple Recipes
 
-### Quick Logging
+As a beginner cook, when I open the recipes page, I want to see beginner-friendly recipes with clear steps so that I can learn how to cook.
 
-As a busy user, when I log meals, I want the process to be fast so that it doesn’t take too much time.
+---
+
+### Ingredient-Based Search
+
+As a beginner cook, when I search for recipes, I want to use ingredients I already have so that I don’t need to buy unnecessary items.
 
 ---
 
 ## Health Professional Features
 
-### Monitoring Clients
+### Viewing Weekly Data
 
-As a health professional, when I access the system, I want to view my clients’ progress so that I can understand their eating habits.
-
----
-
-### Giving Advice
-
-As a health professional, when I review a client’s data, I want to provide feedback so that I can help them improve.
+As a health professional, when I review a client, I want to see a weekly summary of their diet so that I can quickly understand their eating habits.
 
 ---
 
-### Managing Clients
+### Giving Feedback
 
-As a health professional, when I use the system, I want to manage multiple clients efficiently so that I can save time.
+As a health professional, when I review a client’s data, I want to provide feedback so that they can improve their diet.
+
+---
+
+### Recording Notes
+
+As a health professional, when I finish a consultation, I want to save notes so that I can track progress and follow up later.
+
+---
+
+### Setting Targets
+
+As a health professional, when managing clients, I want to set calorie targets so that I can personalise their plans.
+
+---
+
+### Escalating Risk
+
+As a health advisor, when a client is at risk, I want to flag them so that senior professionals can take action.
