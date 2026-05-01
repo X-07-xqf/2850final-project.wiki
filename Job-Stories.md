@@ -1,75 +1,120 @@
+# Job Stories & Acceptance Criteria
 
+## 1. Search Healthy Recipes
 
-We created job stories to describe what different users need from the system and why. These helped guide the features we included in our design.
+**Job Story:**  
+As a user, I want to search for healthy recipes using ingredients I have so that I can prepare meals easily.
+
+**Acceptance Criteria:**
+- Given that I am on the recipe search page  
+  When I enter one or more ingredients  
+  Then I see recipes that match those ingredients  
+
+- Given that no recipes match  
+  When I perform the search  
+  Then I see a message saying "No matching recipes found"
+
 
 ---
 
-## Subscriber Features
+## 2. Filter Recipes
 
-### Recipe Search
+**Job Story:**  
+As a user, I want to filter recipes (e.g., low salt, quick meals) so that I can find meals that fit my health needs.
 
-As a subscriber, when I want to cook, I want to search for recipes using ingredients I already have and apply filters (e.g. low salt or under 30 minutes) so that I can find quick and suitable meals.
+**Acceptance Criteria:**
+- Given that I have searched for recipes  
+  When I apply a filter (e.g., low salt)  
+  Then I see only recipes that match the filter  
 
----
+- Given that no recipes match the filter  
+  When I apply it  
+  Then I see a message suggesting I adjust filters  
 
-### Quick Meal Logging
-
-As a subscriber, when I log a meal, I want to do it quickly using recent or saved meals so that I don’t spend too much time on the app.
-
----
-
-### Daily Reminders
-
-As a subscriber, when I forget to log meals, I want to receive reminders so that I can stay consistent and track my diet properly.
 
 ---
 
-## Beginner Cook Features
+## 3. Save Favourite Recipes
 
-### Saving Recipes
+**Job Story:**  
+As a user, I want to save recipes so that I can easily access them later.
 
-As a beginner cook, when I find a recipe I like, I want to save it so that I can easily find it later.
+**Acceptance Criteria:**
+- Given that I am viewing a recipe  
+  When I click "Save"  
+  Then the recipe is added to my favourites  
 
----
+- Given that I have saved recipes  
+  When I open my favourites  
+  Then I see my saved recipes  
 
-### Viewing Simple Recipes
+- Given that I have no saved recipes  
+  When I open favourites  
+  Then I see "No saved recipes"
 
-As a beginner cook, when I open the recipes page, I want to see beginner-friendly recipes with clear steps so that I can learn how to cook.
-
----
-
-### Ingredient-Based Search
-
-As a beginner cook, when I search for recipes, I want to use ingredients I already have so that I don’t need to buy unnecessary items.
-
----
-
-## Health Professional Features
-
-### Viewing Weekly Data
-
-As a health professional, when I review a client, I want to see a weekly summary of their diet so that I can quickly understand their eating habits.
 
 ---
 
-### Giving Feedback
+## 4. View Recipe Details
 
-As a health professional, when I review a client’s data, I want to provide feedback so that they can improve their diet.
+**Job Story:**  
+As a user, I want to view recipe details so that I can follow instructions and cook the meal.
 
----
+**Acceptance Criteria:**
+- Given that I select a recipe  
+  When I open it  
+  Then I see ingredients and step-by-step instructions  
 
-### Recording Notes
-
-As a health professional, when I finish a consultation, I want to save notes so that I can track progress and follow up later.
-
----
-
-### Setting Targets
-
-As a health professional, when managing clients, I want to set calorie targets so that I can personalise their plans.
 
 ---
 
-### Escalating Risk
+## 5. Daily Reminder Notifications
 
-As a health advisor, when a client is at risk, I want to flag them so that senior professionals can take action.
+**Job Story:**  
+As a user, I want to receive daily reminders to log my meals so that I stay consistent with healthy eating.
+
+**Acceptance Criteria:**
+- Given that I enable reminders  
+  When I select a time  
+  Then the system schedules daily notifications  
+
+- Given that I disable reminders  
+  When I turn them off  
+  Then notifications stop  
+
+
+---
+
+## 6. Log Meals
+
+**Job Story:**  
+As a user, I want to log my meals quickly so that I can track what I eat daily.
+
+**Acceptance Criteria:**
+- Given that I select a saved or recent meal  
+  When I confirm  
+  Then the meal is logged  
+
+- Given that an error occurs  
+  When I log a meal  
+  Then an error message is displayed  
+
+
+---
+
+## 7. View Weekly Progress (Optional / Advanced)
+
+**Job Story:**  
+As a user, I want to view my weekly eating habits so that I can track my progress.
+
+**Acceptance Criteria:**
+- Given that I have logged meals  
+  When I view weekly summary  
+  Then I see an overview of my meals  
+
+- Given that no data exists  
+  When I open summary  
+  Then I see "No data available"
+
+
+---
