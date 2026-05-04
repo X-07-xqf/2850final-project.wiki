@@ -68,19 +68,19 @@ As a subscriber, I want to view recipe details so that I can follow instructions
 
 ---
 
-## 5. Daily Reminder Notifications
+## 5. Provide feedback
 
 **Job Story:**  
-As a subscriber, I want to receive daily reminders to log my meals so that I stay consistent with healthy eating.
+As a health professional, I want to provide structured feedback to my clients so that they can improve their eating habits.
 
 **Acceptance Criteria:**
-- Given that I enable reminders  
-  When I select a time  
-  Then the system schedules daily notifications  
+- Given that I attempt to submit empty feedback
+  When I click submit
+  Then the system displays an error message and prevents submission  
 
-- Given that I disable reminders  
-  When I turn them off  
-  Then notifications stop  
+- Given that feedback has been submited
+  When the client logs into their account
+  Then they can view the feedback in their messages with their health professional
 
 
 ---
@@ -102,7 +102,32 @@ As a subscriber, I want to log my meals quickly so that I can track what I eat d
 
 ---
 
-## 7. View Weekly Progress (Optional / Advanced)
+## 7. Provide feedback
+
+**Job Story:**  
+As a health professional, I want to view aggregated weekly summaries for each client so that I do not need to review raw daily logs.
+
+**Acceptance Criteria:**
+- Given that I am viewing a client’s weekly summary
+  When the weekly summary is generated
+  Then the system displays whether calorie intake has increased or decreased compared to the previous week
+
+- Given that I am viewing a client’s weekly summary
+  When no food entries exist for the selected 7-day period
+  Then the system displays a “No entries” message
+
+## 8. View client calorie target
+
+**Job Story:**  
+As a health professional, I want to see when a client's calorie intake exceeds their goal so that I can send them feedback accordingly to keep them on track.
+
+**Acceptance Criteria:**
+- Given that a client has a personalised calorie target set
+  When the weekly average intake exceeds the target
+  Then the system highlights the weekly summary and displays a 'needs attention' message
+
+
+## 9. View Weekly Progress (Optional / Advanced)
 
 **Job Story:**  
 As a subscriber, I want to view my weekly eating habits so that I can track my progress.
@@ -115,6 +140,8 @@ As a subscriber, I want to view my weekly eating habits so that I can track my p
 - Given that no data exists  
   When I open summary  
   Then I see "No data available"
+
+
 
 
 ---
