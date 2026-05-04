@@ -47,34 +47,14 @@ erDiagram
 
     diaryEntry {
         item foodItem
-        exerciseType varchar
-        exerciseMins int
-        calsBurnt int
         mealType varchar 
         quantityGrams int
         entryDate datetime
-        notes varchar
         createdAt datetime 
     }
 
-    nutritionalGoals {
-        userID userID
-        dailyCals int
-        dailyProtein int
-        dailyCarbs varchar
-        dailyFat varchar
-        dailyFiber varchar
-        setAt datetime
-    }
-
-    weightGoal {
-        userID userID
-        goalWeight varchar
-        startWeight varchar
-        currentWeight varchar
-
-    }
-
+ 
+  
 
 
     recipe {
@@ -105,8 +85,6 @@ erDiagram
 
 
     subscriber ||--o{ diaryEntry : "records"
-    subscriber ||--o| nutritionalGoals : "sets"
-    subscriber ||--o| weightGoal : "sets"
     subscriber ||--o{ recipe : "creates"
     professional ||--o{ recipe : "creates"
 
