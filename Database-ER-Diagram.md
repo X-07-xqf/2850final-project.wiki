@@ -1,5 +1,3 @@
-# Database Diagram
-
 ## Entity Relationship Diagram (Mermaid)
 
 ```mermaid
