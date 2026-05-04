@@ -1,8 +1,6 @@
-# Design and Planning
-
 ## Initial Design Ideas
 
-We initially created a few UI wireframes during the design stage to envision how the website might look. The goal was to keep the interface accessible and easy to use, especially for users who are not very experienced with technology.
+We initially created a few UI wireframes during the design stage to envision how we want the website to look. The goal was to keep the interface accessible and easy to use, especially for users who are not very experienced with technology.
 Page flow:
 
 ```mermaid
@@ -17,9 +15,7 @@ flowchart TD
     B --> H[Nutritional Goals]
 
     D --> D1[Add Food Entry]
-    D --> D2[Add Exercise]
     D --> D3[View Daily Summary]
-    D --> D4[View Trends / Charts]
 
     E --> E1[Recipe List / Search Results]
     E1 --> E2[Recipe Detail]
@@ -28,32 +24,23 @@ flowchart TD
 
     F --> F1[Edit Profile]
     F --> F2[My Favourites]
-    F --> F3[My Ratings]
 
-    G --> G1[Conversation with Professional]
-    G1 --> G2[Reserve Consultation]
-    G2 --> G3[Select Time Slot]
-    G3 --> G4[Confirm Reservation]
+    G --> G1[Chat with Professional]
 
-    C --> I[Client List]
     C --> J[Messages]
     C --> K[Professional Profile]
 
-    I --> I1[Client Detail / Diary View]
-    I1 --> I2[Send Advice]
+    C --> I1[Client Detail / Diary View]
+    C --> I2[Direct Message]
 
-    J --> J1[Receive Reservation]
-    J1 --> J2[Consultation]
-    J2 --> J3[Conversation with Client]
+  
 ```
 
 ---
 
-INSERT IMAGE
 
+<img width="449" height="660" alt="ui design" src="https://github.com/user-attachments/assets/5659e79d-f3d7-4590-a83c-bfd3d697efaf" />
 
-
-Initial class diagram:
 
 ## Application-layer class diagram
 
@@ -64,10 +51,10 @@ classDiagram
     %% --- core platform / config ---
     class Application {
         +main()
-        +configureSecurity()
-        +configureDatabase()
-        +configureRouting()
-        +configureTemplating()
+        +Security()
+        +Database()
+        +Routing()
+        +Templating()
     }
     class UserSession {
         +Int userId
