@@ -22,7 +22,7 @@
 | Add recipe to favourites | Star-rating buttons are clickable but do not announce their pressed state via `aria-pressed`, making this inaccessible to screen-reader users. | Fix |
 | Log in | Error message "Invalid credentials" appears above the form but is not announced to screen readers (no `role="alert"` / `aria-live`). | Fix |
 
-## Time-on-task
+## Time taken per task
 
 | Task                         | Time | Result                  |
 | -------------------------------- | ---- | ----------------------- |
