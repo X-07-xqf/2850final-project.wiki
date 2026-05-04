@@ -116,6 +116,9 @@ As a health professional, I want to view aggregated weekly summaries for each cl
   When no food entries exist for the selected 7-day period
   Then the system displays a “No entries” message
 
+---
+
+
 ## 8. View client calorie target
 
 **Job Story:**  
@@ -125,6 +128,9 @@ As a health professional, I want to see when a client's calorie intake exceeds t
 - Given that a client has a personalised calorie target set
   When the weekly average intake exceeds the target
   Then the system highlights the weekly summary and displays a 'needs attention' message
+
+---
+
 
 
 ## 9. View Weekly Progress (Optional / Advanced)
