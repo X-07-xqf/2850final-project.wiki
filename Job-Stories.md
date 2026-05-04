@@ -3,7 +3,7 @@
 ## 1. Search Healthy Recipes
 
 **Job Story:**  
-As a user, I want to search for healthy recipes using ingredients I have so that I can prepare meals easily.
+As a subscriber, I want to search for healthy recipes using ingredients I have so that I can prepare meals easily.
 
 **Acceptance Criteria:**
 - Given that I am on the recipe search page  
@@ -20,7 +20,7 @@ As a user, I want to search for healthy recipes using ingredients I have so that
 ## 2. Filter Recipes
 
 **Job Story:**  
-As a user, I want to filter recipes (e.g., low salt, quick meals) so that I can find meals that fit my health needs.
+As a subscriber, I want to filter recipes (e.g., low salt, quick meals) so that I can find meals that fit my health needs.
 
 **Acceptance Criteria:**
 - Given that I have searched for recipes  
@@ -37,7 +37,7 @@ As a user, I want to filter recipes (e.g., low salt, quick meals) so that I can 
 ## 3. Save Favourite Recipes
 
 **Job Story:**  
-As a user, I want to save recipes so that I can easily access them later.
+As a subscriber, I want to save recipes so that I can easily access them later.
 
 **Acceptance Criteria:**
 - Given that I am viewing a recipe  
@@ -58,7 +58,7 @@ As a user, I want to save recipes so that I can easily access them later.
 ## 4. View Recipe Details
 
 **Job Story:**  
-As a user, I want to view recipe details so that I can follow instructions and cook the meal.
+As a subscriber, I want to view recipe details so that I can follow instructions and cook the meal.
 
 **Acceptance Criteria:**
 - Given that I select a recipe  
@@ -71,7 +71,7 @@ As a user, I want to view recipe details so that I can follow instructions and c
 ## 5. Daily Reminder Notifications
 
 **Job Story:**  
-As a user, I want to receive daily reminders to log my meals so that I stay consistent with healthy eating.
+As a subscriber, I want to receive daily reminders to log my meals so that I stay consistent with healthy eating.
 
 **Acceptance Criteria:**
 - Given that I enable reminders  
@@ -88,7 +88,7 @@ As a user, I want to receive daily reminders to log my meals so that I stay cons
 ## 6. Log Meals
 
 **Job Story:**  
-As a user, I want to log my meals quickly so that I can track what I eat daily.
+As a subscriber, I want to log my meals quickly so that I can track what I eat daily.
 
 **Acceptance Criteria:**
 - Given that I select a saved or recent meal  
@@ -105,7 +105,7 @@ As a user, I want to log my meals quickly so that I can track what I eat daily.
 ## 7. View Weekly Progress (Optional / Advanced)
 
 **Job Story:**  
-As a user, I want to view my weekly eating habits so that I can track my progress.
+As a subscriber, I want to view my weekly eating habits so that I can track my progress.
 
 **Acceptance Criteria:**
 - Given that I have logged meals  
