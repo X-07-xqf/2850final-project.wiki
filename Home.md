@@ -30,8 +30,8 @@ These are normal users who want to improve their health. They can:
 ### Health professionals
 These are people like nutritionists who:
 - monitor users’ progress
-- give advice
-- help users stay on track
+- give advice via direct messages to clients
+- see which clients are on track or need attention
 
 ---
 
@@ -46,7 +46,3 @@ The system can:
 - let users save their favourite recipes
 
 ---
-
-## Why we chose this idea
-
-We chose this topic because it is realistic and relevant. Many people struggle with healthy eating, especially with busy lifestyles. This system aims to make healthy choices easier and more practical.
