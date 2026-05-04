@@ -12,8 +12,8 @@ We also reflected on our work each week to understand what went well and what co
 
 ### Week 1
 - Planned the project and discussed the overall idea and system features  
-- Created user personas, job stories, and acceptance criteria  
-- Produced 8 personas, 12 job stories, and 28 acceptance criteria as a group  
+- Created user personas, user stories, and acceptance criteria  
+- Produced 8 personas, 12 user stories, and 28 acceptance criteria as a group  
 - Organised the work so each member contributed equally  
 - Compiled all work into a presentation to later transfer into the GitHub wiki
 
