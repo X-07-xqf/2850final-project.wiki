@@ -1,8 +1,5 @@
 # Database Diagram
 
-Below is our Entity Relationship Diagram for the Good Food & Healthy Eating system:
-
-
 # Good Food & Healthy Eating — ER Diagram
 
 ## Entity Relationship Diagram (Mermaid)
