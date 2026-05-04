@@ -71,14 +71,14 @@ As a subscriber, I want to view recipe details so that I can follow instructions
 ## 5. Provide feedback
 
 **Job Story:**  
-As a health professional, I want to provide structured feedback to my clients so that they can improve their eating habits.
+As a health professional, I want to provide structured feedback to my clients via direct messaging so that they can improve their eating habits.
 
 **Acceptance Criteria:**
-- Given that I attempt to submit empty feedback
+- Given that I attempt to send an empty message
   When I click submit
   Then the system displays an error message and prevents submission  
 
-- Given that feedback has been submited
+- Given that I have sent a message to a client
   When the client logs into their account
   Then they can view the feedback in their messages with their health professional
 
