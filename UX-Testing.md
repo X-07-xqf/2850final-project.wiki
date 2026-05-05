@@ -1,32 +1,28 @@
 # UX Testing
 
-Three rounds of moderated walkthroughs across the build cycle. One
-participant per round, same observer. The point was to find issues
-fast, ship a fix, and re-test next round.
-
 ---
 
 ## Round 1 — v0.4.5, 2026-04-30
 
-**Participant:** Leeds undergrad, not CS. Roughly Eleanor (busy young professional).
-**Browser:** Chrome 124 / macOS / 1440 × 900; iPhone 13 viewport via DevTools.
-**Account:** `alice@email.com`.
+Participant: University of Leeds student (not enrolled in CS). Similar to our persona Eleanor (busy young professional).
+Browser: Chrome
+Account:`alice@email.com`.
 
 ### Tasks
-1. Sign in and reach today's dashboard.
-2. Log oatmeal to today's breakfast. *(Job story 6)*
-3. Find a salmon recipe and save to favourites. *(Job stories 1, 3)*
-4. Set a daily calorie goal. *(User story 5)*
-5. Read a message from the dietitian and reply. *(Job story 5)*
+1. Sign in and navigate to dashboard.
+2. Log oatmeal to today's breakfast. 
+3. Find a salmon recipe and save to favourites. 
+4. Set a daily calorie goal.
+5. Read a message from the health professional and reply.
 
 ### Findings → fixes
 
-| # | What broke | What we changed | Version |
-|---|---|---|---|
-| 1 | "Add to diary" button stayed disabled after typing "oatmeal"; no hint why. | Added inline hint; later replaced search with a visual food picker grid. | v0.5.1 (#38), v0.6.33 (#114) |
-| 2 | Missed Goals in the sidebar — inactive links too low-contrast. | Bumped inactive link colour. | v0.6.10 (#62) |
-| 3 | Star-rating buttons had no `aria-pressed`. | Added `aria-pressed`. | v0.6.10 (#62) |
-| 4 | Login error not read by screen readers. | Added `role="alert"` / `aria-live`. | v0.6.10 (#62) |
+| # | Issue observed | To change |
+|---|---|---|
+| 1 | "Add to diary" button stayed disabled after typing "oatmeal"; no hint why. | Added inline hint; later replaced search with a visual food picker grid. | 
+| 2 | Missed Goals in the sidebar — inactive links too low-contrast. | Bumped inactive link colour. | 
+| 3 | Star-rating buttons had no `aria-pressed`. | Added `aria-pressed`. | 
+| 4 | Login error not read by screen readers. | Added `role="alert"` / `aria-live`. | 
 
 ### Time on task
 
