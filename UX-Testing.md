@@ -15,7 +15,7 @@ Account:`alice@email.com`.
 
 ### Findings
 
-| # | Issue observed | Fix | Shipped in |
+| # | Issue observed | Fix | Issue number |
 |---|---|---|---|
 | 1 | "Add to diary" button stayed disabled after typing "oatmeal" with no hint as to why. | Add inline hint or replace search with a visual food picker grid. | #38, #114 |
 | 2 | Missed Goals in the sidebar as inactive links are too low-contrast. | Bump inactive link colour. | #62 |
@@ -48,7 +48,7 @@ Accounts: new account registered during the test, `sarah@clinic.com` for the pro
 
 ### Findings
 
-| # | Issue observed | Fix | Shipped in |
+| # | Issue observed | Fix | Issue number |
 |---|---|---|---|
 | 1 | Couldn't tell whether Tuesday had any logged meals as progress lines looked identical for empty days and days with few items logged. | New 12 px pill bars. | #80 |
 | 2 | On a 1920 px monitor the page stopped halfway and the right ~30 % was blank. | Widen `.main` from 1200 → 1680 px, switch padding to `clamp()`. | #102 |
@@ -81,7 +81,7 @@ Accounts: new subscriber + `sarah@clinic.com`.
 
 ### Findings
 
-| # | Issue observed | Fix | Shipped in |
+| # | Issue observed | Fix | Issue number |
 |---|---|---|---|
 | 1 | Messages list only showed past conversations, with no way to start a chat with someone they hadn't messaged. | Add a directory section listing every opposite-role user not yet in conversation. | #108 |
 | 2 | The message sent from the first device never reached the second, and upon refreshing, the message was gone from the first device too. | Switch body to `URLSearchParams` and add a 4-second polling endpoint for cross-device updates. | #122, #126 |
