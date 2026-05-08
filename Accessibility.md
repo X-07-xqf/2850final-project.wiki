@@ -1,5 +1,5 @@
-WCAG 2.1 AA (user story 14)
-As a user using a screen reader or keyboard, I want to navigate the app with focus indicators, ARIA labels, and `prefers-reduced-motion` honoured,so that my disability does not block me from logging food.
+WCAG 2.1 AA (user story 14):
+As a user using a screen reader or keyboard, I want to navigate the app with focus indicators, ARIA labels, and `prefers-reduced-motion` honoured, so that my disability does not block me from logging food.
 
 ## Testing
 
