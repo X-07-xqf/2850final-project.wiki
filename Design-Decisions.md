@@ -1,7 +1,7 @@
 Significant design decisions we made throughout the project.
 
 ## Feature-based module layout
-Initially, Ktor scaffold split code by layer (`routes/`, `services/`, `tables/`). After ~5 features cross-feature coupling was hard to follow.
+Initially, Ktor scaffold split code by layer. After ~5 features cross-feature coupling was hard to follow.
 We then restructured to feature-based modules, such as auth, diary, recipes, with each folder containing its own routes and Exposed tables.
 
 ## Visual identity change
@@ -15,9 +15,6 @@ We thought that Good Food seemed too generic, and renamed to Sage as this better
 We also created a custom green logo featuring a sage leaf.
 
 ## Created a public landing page
-**Trigger.** `/` redirected straight to `/login` for everyone. New
-visitors had no way to evaluate the product before committing to
-register.
 Our original system redirected straight to login, and we felt that a landing page would elevate the website and make it seem more professional
 
 ## Liquid glass card system
