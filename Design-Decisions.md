@@ -18,7 +18,7 @@ We also created a custom green logo featuring a sage leaf.
 Our original system redirected straight to login, and we felt that a landing page would elevate the website and make it seem more professional
 
 ## Liquid glass card system
-We felt that flat cream cards on a flat cream page lacked depth, so we implemented translucent cards with `backdrop-filter` blur, multi-layer inset highlights, and atmospheric backdrop layer. However, this caused the sidebar to become blurry on mobile, which was later fixed.
+We felt that flat cream cards on a flat cream page lacked depth, so we implemented translucent cards with backdrop-filter blur, multi-layer inset highlights, and atmospheric backdrop layer. However, this caused the sidebar to become blurry on mobile, which was later fixed.
 
 ## H2 to PostgreSQL on Render
 Render's free tier wipes the container filesystem on every redeploy, so the demo would lose all data on every push.
