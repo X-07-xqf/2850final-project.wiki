@@ -17,10 +17,10 @@ Account:`alice@email.com`.
 
 | # | Issue observed | Fix | Shipped in |
 |---|---|---|---|
-| 1 | "Add to diary" button stayed disabled after typing "oatmeal" with no hint as to why. | Add inline hint or replace search with a visual food picker grid. | v0.5.1 (#38), v0.6.33 (#114) |
-| 2 | Missed Goals in the sidebar as inactive links are too low-contrast. | Bump inactive link colour. | v0.6.10 (#62) |
-| 3 | Star-rating buttons had no `aria-pressed`. | Add `aria-pressed`. | v0.6.10 (#62) |
-| 4 | Login error not read by screen readers. | Add `role="alert"` / `aria-live`. | v0.6.10 (#62) |
+| 1 | "Add to diary" button stayed disabled after typing "oatmeal" with no hint as to why. | Add inline hint or replace search with a visual food picker grid. | #38, #114 |
+| 2 | Missed Goals in the sidebar as inactive links are too low-contrast. | Bump inactive link colour. | #62 |
+| 3 | Star-rating buttons had no `aria-pressed`. | Add `aria-pressed`. | #62 |
+| 4 | Login error not read by screen readers. | Add `role="alert"` / `aria-live`. | #62 |
 
 ### Time taken per task
 
@@ -50,10 +50,10 @@ Accounts: new account registered during the test, `sarah@clinic.com` for the pro
 
 | # | Issue observed | Fix | Shipped in |
 |---|---|---|---|
-| 1 | Couldn't tell whether Tuesday had any logged meals as progress lines looked identical for empty days and days with few items logged. | New 12 px pill bars. | v0.6.16 (#80) |
-| 2 | On a 1920 px monitor the page stopped halfway and the right ~30 % was blank. | Widen `.main` from 1200 → 1680 px, switch padding to `clamp()`. | v0.6.27 (#102) |
-| 3 | When logged in as professional, a client at 130 % of goal still showed `100 %` / `On Track`. | Tighten compliance band to 80–100 % On Track. | v0.6.34 (#116) |
-| 4 | On register screen, submit button was out of view and the page wouldn't scroll. | `.auth-body` switched to column flex + `margin: auto 0` | v0.6.32 (#112) |
+| 1 | Couldn't tell whether Tuesday had any logged meals as progress lines looked identical for empty days and days with few items logged. | New 12 px pill bars. | #80 |
+| 2 | On a 1920 px monitor the page stopped halfway and the right ~30 % was blank. | Widen `.main` from 1200 → 1680 px, switch padding to `clamp()`. | #102 |
+| 3 | When logged in as professional, a client at 130 % of goal still showed `100 %` / `On Track`. | Tighten compliance band to 80–100 % On Track. | #116 |
+| 4 | On register screen, submit button was out of view and the page wouldn't scroll. | `.auth-body` switched to column flex + `margin: auto 0` | #112 |
 
 ### Time taken per task
 
@@ -83,8 +83,8 @@ Accounts: new subscriber + `sarah@clinic.com`.
 
 | # | Issue observed | Fix | Shipped in |
 |---|---|---|---|
-| 1 | Messages list only showed past conversations, with no way to start a chat with someone they hadn't messaged. | Add a directory section listing every opposite-role user not yet in conversation. | v0.6.30 (#108) |
-| 2 | The message sent from the first device never reached the second, and upon refreshing, the message was gone from the first device too. | Switch body to `URLSearchParams` and add a 4-second polling endpoint for cross-device updates. | v0.6.37 (#122), v0.6.39 (#126) |
+| 1 | Messages list only showed past conversations, with no way to start a chat with someone they hadn't messaged. | Add a directory section listing every opposite-role user not yet in conversation. | #108 |
+| 2 | The message sent from the first device never reached the second, and upon refreshing, the message was gone from the first device too. | Switch body to `URLSearchParams` and add a 4-second polling endpoint for cross-device updates. | #122, #126 |
 
 ### Time taken per task
 
