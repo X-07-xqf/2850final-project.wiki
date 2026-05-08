@@ -1,6 +1,3 @@
-# Accessibility Audit
-
-## Target
 WCAG 2.1 AA (user story 14)
 As a user using a screen reader or keyboard, I want to navigate the app with focus indicators, ARIA labels, and `prefers-reduced-motion` honoured,so that my disability does not block me from logging food.
 
@@ -55,6 +52,3 @@ As a user using a screen reader or keyboard, I want to navigate the app with foc
 | 3.3.1 | Error Identification | Login error has `role="alert"` |
 | 4.1.2 | Name, Role, Value | `aria-label` on icon-only buttons; `aria-pressed` on toggles; `aria-expanded` on menu toggle |
 | 4.1.3 | Status Messages | Toast region uses `aria-live="polite"`; chat scroll is `role="log" aria-live="polite"`; progress bars use `aria-valuemin / max / now` |
-
-
-Look for a green Accessibility score with no Critical findings.
