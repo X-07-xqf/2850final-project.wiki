@@ -1,12 +1,10 @@
 # Accessibility Audit
 
 ## Target
-WCAG 2.1 AA, driven by user story #14:
-> *As a user using a screen reader or keyboard, I want to navigate the app
-> with focus indicators, ARIA labels, and `prefers-reduced-motion` honoured,
-> so that my disability does not block me from logging food.*
+WCAG 2.1 AA (user story 14)
+As a user using a screen reader or keyboard, I want to navigate the app with focus indicators, ARIA labels, and `prefers-reduced-motion` honoured,so that my disability does not block me from logging food.
 
-## What we tested
+## Testing
 
 | Area | How |
 |---|---|
@@ -14,21 +12,20 @@ WCAG 2.1 AA, driven by user story #14:
 | Screen reader | macOS VoiceOver on login, dashboard, diary, recipes, messages, goals |
 | Colour contrast | Lighthouse Accessibility audit on every page, light + dark themes |
 | Reduced motion | macOS System Settings → Reduce Motion toggled on, verified all auto-animations stop |
-| Touch targets | Manual measure on iPhone 13 viewport — every interactive element ≥ 44 × 44 px |
 | Forms | Label association via `for` / `id`, error announcement |
-| Mobile | iOS Safari real device — input font 16 px (no auto-zoom), `100dvh` (no URL bar cut), overscroll-behavior on modals |
+| Mobile | iPhone — input font 16 px (no auto-zoom), `100dvh` (no URL bar cut), overscroll-behavior on modals |
 
 ## Tools
 
-- Chrome DevTools Lighthouse — Accessibility audit
+- Chrome DevTools Lighthouse
 - axe DevTools browser extension
 - macOS VoiceOver
 - Manual keyboard-only walkthrough
-- Real-device test: iPhone 13, Chrome 124 / Safari
+- Test device: Chrome, iPhone (Safari)
 
-## Findings → fixes
+## Findings
 
-| Issue | Fix | Shipped in |
+| Issue | Fix | Issue number |
 |---|---|---|
 | Star-rating buttons missing `aria-pressed` | Added `aria-pressed` toggle | #62 |
 | Login error not announced to screen readers | Added `role="alert"` + `aria-live="assertive"` | #62 |
@@ -59,21 +56,5 @@ WCAG 2.1 AA, driven by user story #14:
 | 4.1.2 | Name, Role, Value | `aria-label` on icon-only buttons; `aria-pressed` on toggles; `aria-expanded` on menu toggle |
 | 4.1.3 | Status Messages | Toast region uses `aria-live="polite"`; chat scroll is `role="log" aria-live="polite"`; progress bars use `aria-valuemin / max / now` |
 
-## Known limitations
-
-- Manual + Lighthouse only. Not a formal third-party accessibility audit.
-- Screen-reader pass was VoiceOver only — no NVDA / JAWS test.
-- Calorie ring and weekly chart use SVG; raw numbers are rendered alongside as text fallback for screen readers, but the chart itself has no `<title>` element.
-- Recipe cover emojis are decorative (`aria-hidden="true"`); the recipe title carries the meaning.
-
-## How a marker can verify
-
-```
-Open Chrome DevTools → Lighthouse → Accessibility, run on:
-  https://two850final-project.onrender.com/login
-  https://two850final-project.onrender.com/dashboard   (after sign-in)
-  https://two850final-project.onrender.com/diary
-  https://two850final-project.onrender.com/recipes
-```
 
 Look for a green Accessibility score with no Critical findings.
